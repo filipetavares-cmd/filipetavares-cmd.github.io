@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suporte - ChessSwiss</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6; color: #333;
+            background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 100%);
+            min-height: 100vh; padding: 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; background: white; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.2); overflow: hidden; }
+        .header { background: linear-gradient(135deg, #1B5E20 0%, #388E3C 100%); color: white; padding: 40px 30px; text-align: center; }
+        .header h1 { font-size: 2em; margin-bottom: 10px; }
+        .header p { font-size: 1.1em; opacity: 0.9; }
+        .content { padding: 40px 30px; }
+        .section { margin-bottom: 40px; }
+        .section h2 { color: #1B5E20; font-size: 1.5em; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #1B5E20; }
+        .section p { margin-bottom: 15px; color: #555; }
+        .contact-info { background: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 4px solid #1B5E20; }
+        .contact-info p { margin-bottom: 10px; }
+        .contact-info strong { color: #1B5E20; }
+        .faq { background: #f8f9fa; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+        .faq h3 { color: #1B5E20; margin-bottom: 10px; }
+        .faq p { color: #555; }
+        .footer { background: #f8f9fa; padding: 20px 30px; text-align: center; color: #777; font-size: 0.9em; }
+        a { color: #1B5E20; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        @media (max-width: 600px) { .header h1 { font-size: 1.5em; } .content { padding: 30px 20px; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>&#9822; ChessSwiss</h1>
+            <p>Suporte &amp; Central de Ajuda</p>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2>Contato</h2>
+                <div class="contact-info">
+                    <p><strong>Desenvolvedor:</strong> Filipe Tavares</p>
+                    <p><strong>Email:</strong> <a href="mailto:filipetavares@terra.com.br">filipetavares@terra.com.br</a></p>
+
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Perguntas Frequentes</h2>
+                
+                <div class="faq">
+                    <h3>Como criar um novo torneio?</h3>
+                    <p>Na tela inicial, toque no botão "+" no canto inferior direito. Preencha o nome do torneio, cidade, número de rodadas e demais configurações. Depois adicione os jogadores e toque em "Iniciar Torneio".</p>
+                </div>
+                
+                <div class="faq">
+                    <h3>Como funciona o sistema suíço?</h3>
+                    <p>O sistema suíço emparelha jogadores com pontuação semelhante, evitando repetir adversários. O ChessSwiss segue as regras FIDE para emparceiamento, alternância de cores e critérios de desempate.</p>
+                </div>
+                
+                <div class="faq">
+                    <h3>Posso importar jogadores de uma planilha?</h3>
+                    <p>Sim! Na tela de jogadores, toque no ícone de importação e selecione um arquivo XLSX com colunas: Nome, Rating, Federação, TPN.</p>
+                </div>
+                
+                <div class="faq">
+                    <h3>Como exportar o relatório do torneio?</h3>
+                    <p>No hub do torneio, toque em "Relatório Completo". O app gera um PDF com classificação, cross table e estatísticas. Você pode imprimir via AirPrint ou compartilhar.</p>
+                </div>
+                
+                <div class="faq">
+                    <h3>O que acontece se um jogador chegar atrasado?</h3>
+                    <p>Use o botão "Jogo Avulso" na tela de emparceiramento para adicionar um par manual na rodada atual. Isso permite incluir jogadores que chegaram depois do início.</p>
+                </div>
+                
+                <div class="faq">
+                    <h3>Quais critérios de desempate são usados?</h3>
+                    <p>Por padrão, o app usa os critérios mais comuns no Brasil: Buchholz Cut-1, Buchholz Total, Sonneborn-Berger, Progressivo, Confronto Direto, Vitórias e Vitórias com Pretas. Você pode personalizar a ordem nas configurações do torneio.</p>
+                </div>
+                
+                <div class="faq">
+                    <h3>Meus dados são salvos na nuvem?</h3>
+                    <p><strong>Não.</strong> Todos os dados são armazenados localmente no seu dispositivo. Se desinstalar o app, os dados serão perdidos. Recomendamos exportar os torneios importantes em XLSX ou PDF.</p>
+                </div>
+                
+                <div class="faq">
+                    <h3>O app funciona offline?</h3>
+                    <p><strong>Sim!</strong> A organização de torneios, os emparelhamentos e a classificação funcionam offline. Anúncios, se disponíveis na versão instalada, precisam de conexão, mas não são necessários para organizar torneios.</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Reportar um Bug</h2>
+                <p>Encontrou um problema? Envie um email para <a href="mailto:filipetavares@terra.com.br">filipetavares@terra.com.br</a> com:</p>
+                <ul style="margin-left: 20px; color: #555;">
+                    <li>Modelo do dispositivo e versão do iOS</li>
+                    <li>Descrição do problema</li>
+                    <li>Passos para reproduzir</li>
+                    <li>Capturas de tela, sem dados pessoais de jogadores (se possível)</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Sugestões de Funcionalidades</h2>
+                <p>Tem uma ideia para melhorar o app? Adoramos ouvir sugestões! Envie para <a href="mailto:filipetavares@terra.com.br">filipetavares@terra.com.br</a>.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Legal</h2>
+                <p><a href="privacy-policy.html">Política de Privacidade</a></p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2026 Filipe Tavares. Todos os direitos reservados.</p>
+            <p>ChessSwiss</p>
+        </div>
+    </div>
+</body>
+</html>
